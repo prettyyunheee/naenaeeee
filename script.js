@@ -1,0 +1,5 @@
+document.querySelectorAll('.masthead nav a').forEach(a=>a.addEventListener('click',()=>{}));
+const form=document.querySelector('#guest-form');
+form.addEventListener('submit',e=>{e.preventDefault();const name=document.querySelector('#guest-name').value.trim();const msg=document.querySelector('#guest-message').value.trim();const note=document.createElement('div');note.className='guest-note';const strong=document.createElement('b');strong.textContent=name+' says: ';note.append(strong,document.createTextNode(msg));document.querySelector('#guest-notes').prepend(note);form.reset();});
+document.querySelector('#play').addEventListener('click',()=>{document.querySelector('.player-note').textContent='♫ your Y2K playlist belongs here ♡';});
+document.querySelector('#pause').addEventListener('click',()=>{document.querySelector('.player-note').textContent='paused in a pretty little moment ♡';});
